@@ -1,0 +1,15 @@
+# Generated results
+outputs/
+
+# Python artifacts and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editor/system artifacts and temporary spreadsheet files
+.DS_Store
+Thumbs.db
+~$*.xlsx
